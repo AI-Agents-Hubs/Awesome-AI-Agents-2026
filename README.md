@@ -48,6 +48,7 @@ A curated list of **AI agents, frameworks, and tools for building autonomous AI 
 
 | Tool                                             | Description                         |
 | ------------------------------------------------ | ----------------------------------- |
+| [Agent QA](https://github.com/vostride/agent-qa) | Source-available CLI and MCP server for natural-language web and mobile application testing |
 | [LiteLLM](https://github.com/BerriAI/litellm)    | Unified interface for LLM APIs      |
 | [Helicone](https://github.com/helicone/helicone) | Observability platform for LLM apps |
 
@@ -60,5 +61,4 @@ ai-agents • llm-agents • autonomous-agents • ai-tools • machine-learning
 
 
 ---
-
 
